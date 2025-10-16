@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SRPOCP", "SRPOCP\SRPOCP.csproj", "{2EEF6D95-4AF4-474F-9EE2-06F2E83BD6F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EEF6D95-4AF4-474F-9EE2-06F2E83BD6F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EEF6D95-4AF4-474F-9EE2-06F2E83BD6F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EEF6D95-4AF4-474F-9EE2-06F2E83BD6F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EEF6D95-4AF4-474F-9EE2-06F2E83BD6F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDFCBD15-9840-40E8-9F3C-B0B4742D1492}
+	EndGlobalSection
+EndGlobal
